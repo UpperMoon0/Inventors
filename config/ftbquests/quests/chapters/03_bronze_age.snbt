@@ -61,7 +61,7 @@
 			title: "Standard Copper and Tin"
 			description: ["The mature foundry converts ore into standardized metal ingots. This is deliberately later than Firstworks primitive copper billets."]
 			tasks: [
-				{ count: 16L, id: "7100000000010306", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
+				{ count: 16L, id: "7100000000010310", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
 				{ count: 8L, id: "7100000000010307", item: { count: 1, id: "ftbmaterials:tin_ingot" }, type: "item" }
 			]
 			x: 10.0d
