@@ -28,8 +28,8 @@
 	quest.7100000000000252.quest_desc: ["Bind coal or charcoal to a stick with Crude Cordage, String, or Twine to craft four torches. Proper Rope is intentionally unnecessary for this small, inexpensive binding."]
 	quest.7100000000000113.title: "A Masonry Furnace"
 	quest.7100000000000113.quest_desc: ["After relying on the campfire through the Stone Age, build its capstone furnace from cobblestone corners, structural brick blocks, and finished leather in the center. The masonry chamber finally concentrates heat for faster cooking and smelting."]
-	quest.7100000000000114.title: "Copper in the Stone"
-	quest.7100000000000114.quest_desc: ["Mine your first Raw Copper and bring Clay from your Stone Age workshops. Copper provides the metal, while clay leads into the refractory materials needed to build and contain your foundry's heat."]
+	quest.7100000000000114.title: "Copper in Stone"
+	quest.7100000000000114.quest_desc: ["Copper begins only after the Stone-age material loops are complete. Bring raw copper, clay, and proven strong hafting before building a hotter workshop."]
 	quest.7100000000000150.title: "Hide and Seek"
 	quest.7100000000000150.quest_desc: ["Hunt carefully and recover raw hides. Fresh hide cannot be used as leather until it has been washed, scraped, tanned, and dried."]
 	quest.7100000000000151.title: "The First Barrel"
@@ -105,30 +105,30 @@
 	quest.7100000000000103.quest_desc: ["Assemble a controller, fuel tank, drain and fire-brick shell, then place a tap and casting table by the drain. Consult the Metalworks guide for the complete structure."]
 	quest.7100000000000116.title: "Shape From Nothing"
 	quest.7100000000000116.quest_desc: ["Create an ingot cast. Pouring molten metal into a precise shape allows it to cool into something you can store and use."]
-	quest.7100000000000104.title: "The First Copper Batch"
-	quest.7100000000000104.quest_desc: ["Feed raw copper into the foundry and pour sixteen ingots. Your first metal stockpile opens the way to stronger tools and useful vessels."]
-	quest.7100000000000105.title: "Cast, Then Assemble"
-	quest.7100000000000105.quest_desc: ["Craft Blueprint Paper from four paper and blue dye (or lapis), then arrange three Blueprint Paper and two wooden rods in the shape of a pickaxe on a crafting table to make a Pickaxe Blueprint. Cast or shape a Copper Pickaxe Head, then assemble it with a wooden rod on a crafting table. Your new tool can be repaired and upgraded as you discover better materials."]
-	quest.7100000000000117.title: "Copper Utilities"
-	quest.7100000000000117.quest_desc: ["Craft a bucket and shears. Carrying fluids and gathering wool will make farming, construction and animal care much easier."]
-	quest.7100000000000243.title: "Tannins to Go"
-	quest.7100000000000243.quest_desc: ["Use an empty bucket on an open Barrel holding at least 1000 mB of Tannin Solution. The filled bucket carries tannin between Barrels without placing it in the world."]
-	quest.7100000000000219.title: "Copper-Bound Storage"
-	quest.7100000000000219.quest_desc: ["Work a copper ingot into Fasteners, then use them to reinforce wooden chests and barrels. Chests and barrels hold bulk supplies while Baskets remain the compact automation buffer."]
+	quest.7100000000000104.title: "First Cast Copper"
+	quest.7100000000000104.quest_desc: ["Melt raw copper in the air-stoked crucible furnace and cast primitive billets. Productive Metalworks does not belong here yet."]
+	quest.7100000000000105.title: "A Copper Knife"
+	quest.7100000000000105.quest_desc: ["Craft a Firstworks Copper Knife using a forged copper ingot, strong binding and stick. It upgrades primitive cutting without requiring a foundry."]
+	quest.7100000000000117.title: "Copper Age Complete"
+	quest.7100000000000117.quest_desc: ["Complete primitive casting, annealing and forging, the bellows and refractory workshop, copper knife and fasteners, Quern milling and plaster. These establish the Tin boundary before the Bronze foundry."]
+	quest.7100000000000243.title: "Leather II"
+	quest.7100000000000243.quest_desc: ["A bellows needs leather that can survive repeated flexing. Rework finished leather in tannin into a heavier industrial grade."]
+	quest.7100000000000219.title: "Copper Fasteners"
+	quest.7100000000000219.quest_desc: ["Heat a forged copper ingot and work it on the Stone Anvil with flatten, draw and bend actions to obtain eight Copper Fasteners. These unlock reinforced storage, the Quern and eventually the Bronze foundry."]
 
-	quest.7100000000000118.title: "Search for Tin"
-	quest.7100000000000118.quest_desc: ["Search the Overworld for tin. It is less common than copper, but the two metals can be combined into a far stronger alloy."]
-	quest.7100000000000106.title: "The First Alloy"
+	quest.7100000000000118.title: "Tin Boundary"
+	quest.7100000000000118.quest_desc: ["Tin may exist in the ground earlier, but Inventors removes its furnace-smelting shortcut. It only becomes useful now, after the complete primitive Copper workshop."]
+	quest.7100000000000106.title: "First Alloy"
 	quest.7100000000000106.quest_desc: ["Melt three parts copper with one part tin to create bronze. Keep the mixture balanced or valuable metal will be left unused in the foundry."]
-	quest.7100000000000119.title: "A Library of Casts"
+	quest.7100000000000119.title: "Library of Casts"
 	quest.7100000000000119.quest_desc: ["Prepare casts for gears, plates and rods. Once these molds are ready, each new batch of metal can be shaped quickly and consistently."]
-	quest.7100000000000120.title: "Heavy Hand Tools"
+	quest.7100000000000120.title: "Bronze Hammer"
 	quest.7100000000000120.quest_desc: ["Cast and assemble a heavy hammer. Its broad head can clear stone faster when opening rooms, tunnels and foundations."]
-	quest.7100000000000121.title: "A Proper Kitchen"
+	quest.7100000000000121.title: "Cooking Workshop"
 	quest.7100000000000121.quest_desc: ["Build a Cooking Pot and combine your harvests into nourishing meals that keep hunger away during long days in the workshop."]
-	quest.7100000000000122.title: "Carry the Workshop"
+	quest.7100000000000122.title: "Field Backpack"
 	quest.7100000000000122.quest_desc: ["Craft a backpack so tools, food and gathered resources no longer compete for every space in your pockets."]
-	quest.7100000000000123.title: "Mechanical Material"
+	quest.7100000000000123.title: "Bronze Age Complete"
 	quest.7100000000000123.quest_desc: ["Work bronze nuggets into stone to create andesite alloy, a rugged composite suitable for your first moving machines."]
 
 	quest.7100000000000107.title: "The Crude Drivetrain"
@@ -233,6 +233,26 @@
 	quest.7100000000000147.quest_desc: ["Cast steel gears for machinery that must survive greater forces. With steel and precision mechanisms mastered, you can construct stable Eyes and seek the End portal."]
 	quest.7100000000000206.title: "The Refined Drivetrain"
 	quest.7100000000000206.quest_desc: ["Combine titanium, steel and Precision Mechanisms with your Basic drivetrain. Refined components reach 512 RPM and carry 8192 SU, providing the power needed for aerospace engineering."]
-	quest.7100000000000266.title: "Bulk Milling"
-	quest.7100000000000266.quest_desc: ["Combine stone, wooden slabs, and Copper Fasteners to craft a Quern. Insert a complete batch of grain or minerals, then crank the upper runner stone with an empty hand (+5 work per crank by default, configurable). The Quern remains hand-operated; later, use a Horse Crank with a Create Millstone to unlock animal-powered bulk milling."]
+	quest.7100000000000266.title: "Bulk Milling and Plaster"
+	quest.7100000000000266.quest_desc: ["Build the Quern from Copper Fasteners, stone and wooden slabs. Crank it manually to grind grain or minerals in batches. Heat calcite to make lime, then combine lime, sand and water in a clay bucket to make plaster."]
+	quest.7100000000000270.title: "Refractory Body"
+	quest.7100000000000270.quest_desc: ["Crush and grind fired bricks with the Mortar and Pestle to obtain grog, then temper clay with it. The copper-fastener Quern is a later upgrade, not a prerequisite."]
+	quest.7100000000000271.title: "Shape the Heat"
+	quest.7100000000000271.quest_desc: ["Use the pottery wheel to form the crucible, tuyere, and reusable casting mold before they are fired."]
+	quest.7100000000000272.title: "Controlled Firing"
+	quest.7100000000000272.quest_desc: ["Build a kiln and fire refractory parts deliberately instead of relying on vanilla furnace shortcuts."]
+	quest.7100000000000273.title: "Forced Air"
+	quest.7100000000000273.quest_desc: ["The bellows is not decoration: the crucible furnace stops processing when its air reserve runs out."]
+	quest.7100000000000274.title: "Primitive Crucible Furnace"
+	quest.7100000000000274.quest_desc: ["Combine fired refractory hardware into a crucible furnace. Keep a bellows beside it and pump air while the metal is hot."]
+	quest.7100000000000275.title: "Anneal and Forge"
+	quest.7100000000000275.quest_desc: ["Anneal cast copper billets, then use a Stone Hammer on the Stone Anvil to shape hot billets into copper ingots. Follow the flatten, draw, bend and flatten sequence while the metal is at least 500 C."]
+	quest.7100000000000280.title: "Foundry Fire Clay"
+	quest.7100000000000280.quest_desc: ["Productive Metalworks starts in Bronze, not Copper. Its fire clay is now made from the refractory-clay and plaster knowledge earned in Firstworks."]
+	quest.7100000000000281.title: "Black Fire Bricks"
+	quest.7100000000000282.title: "Mature Foundry"
+	quest.7100000000000282.quest_desc: ["The Black Foundry Controller recipe consumes Firstworks Copper Fasteners and a fired Crucible, so this machine can never bypass the primitive casting-and-working loop."]
+	quest.7100000000000283.title: "Ingot Casting"
+	quest.7100000000000284.title: "Standard Copper and Tin"
+	quest.7100000000000284.quest_desc: ["The mature foundry converts ore into standardized metal ingots. Primitive copper ingots are already available by hand forging; the foundry now scales up casting and unlocks tin."]
 }

@@ -1,7 +1,7 @@
 // Inventors 0.3.3 Stone -> Copper -> Bronze boundary.
 // Firstworks owns primitive metalworking; Productive Metalworks starts at Bronze.
 ServerEvents.recipes(event => {
-  // Remove the old Copper-age vanilla utility substitutes. Firstworks now owns these tools.
+  // Remove the old copper-to-vanilla utility substitutes; iron utilities remain later.
   event.remove({ id: 'kubejs:copper/copper_shears' })
   event.remove({ id: 'kubejs:copper/copper_bucket' })
 
@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
   ]).id('kubejs:bronze/fire_clay')
 
   // The mature foundry cannot bootstrap itself. Copper Fasteners require a
-  // Firstworks worked-copper billet (cast -> annealed -> hammered), and the
+  // Firstworks forged copper ingot (cast -> annealed -> hammered), and the
   // fired crucible proves the advanced ceramic chain.
   event.remove({ output: 'productivemetalworks:black_foundry_controller' })
   event.shaped('productivemetalworks:black_foundry_controller', [

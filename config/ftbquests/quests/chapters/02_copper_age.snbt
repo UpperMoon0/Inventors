@@ -29,7 +29,7 @@
 			dependencies: ["7100000000000114"]
 			id: "7100000000000270"
 			title: "Refractory Body"
-			description: ["Crush fired brick back into grog, then temper clay with it. Refractory clay is the material boundary between ordinary pottery and metalworking ceramics."]
+			description: ["Crush and grind fired bricks with the Mortar and Pestle to obtain grog, then temper clay with it. The copper-fastener Quern is a later upgrade, not a prerequisite."]
 			tasks: [
 				{ count: 4L, id: "7100000000010271", item: { count: 1, id: "firstworks:grog" }, type: "item" }
 				{ count: 8L, id: "7100000000010272", item: { count: 1, id: "firstworks:refractory_clay" }, type: "item" }
@@ -108,11 +108,13 @@
 		{
 			dependencies: ["7100000000000104"]
 			id: "7100000000000275"
-			title: "Anneal and Work"
-			description: ["A cast billet is only a shape. Anneal it in the kiln, then hammer it on the stone anvil into useful worked copper."]
+			title: "Anneal and Forge"
+			description: ["Anneal cast copper billets, then use a Stone Hammer on the Stone Anvil to shape hot billets into copper ingots. Follow the flatten, draw, bend and flatten sequence while the metal is at least 500 C."]
 			tasks: [
+				{ id: "7100000000010286", item: { count: 1, id: "firstworks:stone_anvil" }, type: "item" }
+				{ id: "7100000000010287", item: { count: 1, id: "firstworks:stone_hammer" }, type: "item" }
 				{ count: 2L, id: "7100000000010284", item: { count: 1, id: "firstworks:annealed_copper_billet" }, type: "item" }
-				{ count: 2L, id: "7100000000010285", item: { count: 1, id: "firstworks:worked_copper_billet" }, type: "item" }
+				{ count: 2L, id: "7100000000010285", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
 			]
 			x: 14.0d
 			y: 1.5d
@@ -120,47 +122,22 @@
 		{
 			dependencies: ["7100000000000275"]
 			id: "7100000000000105"
-			title: "A Real Copper Tool"
-			description: ["Prove the primitive copper chain with a dedicated Firstworks copper tool rather than a generic Silent Gear material substitution."]
-			tasks: [{ id: "7100000000010107", item: { count: 1, id: "firstworks:copper_pickaxe" }, type: "item" }]
+			title: "A Copper Knife"
+			description: ["Craft a Firstworks Copper Knife using a forged copper ingot, strong binding and stick. It upgrades primitive cutting without requiring a foundry."]
+			tasks: [{ id: "7100000000010107", item: { count: 1, id: "firstworks:copper_knife" }, type: "item" }]
 			x: 16.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["7100000000000275"]
 			id: "7100000000000219"
-			title: "Wire and Fasteners"
-			description: ["Turn worked copper into the two small components that make Copper-age machines worth building."]
+			title: "Copper Fasteners"
+			description: ["Heat a forged copper ingot and work it on the Stone Anvil with flatten, draw and bend actions to obtain eight Copper Fasteners. These unlock reinforced storage, the Quern and eventually the Bronze foundry."]
 			tasks: [
 				{ count: 8L, id: "7100000000020218", item: { count: 1, id: "firstworks:copper_fasteners" }, type: "item" }
-				{ count: 8L, id: "7100000000020219", item: { count: 1, id: "firstworks:copper_wire" }, type: "item" }
 			]
 			x: 16.0d
 			y: 3.0d
-		}
-		{
-			dependencies: ["7100000000000219"]
-			id: "7100000000000276"
-			title: "Copper Utilities"
-			description: ["Copper should improve ordinary work too: make proper copper shears and a reusable copper bucket."]
-			tasks: [
-				{ id: "7100000000010286", item: { count: 1, id: "firstworks:copper_shears" }, type: "item" }
-				{ id: "7100000000010287", item: { count: 1, id: "firstworks:copper_bucket" }, type: "item" }
-			]
-			x: 18.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["7100000000000219"]
-			id: "7100000000000277"
-			title: "Copper Textile Workshop"
-			description: ["Upgrade rather than replace the Stone-age textile chain: a copper spindle spins faster and a copper loom halves the manual strokes."]
-			tasks: [
-				{ id: "7100000000010288", item: { count: 1, id: "firstworks:copper_hand_spindle" }, type: "item" }
-				{ id: "7100000000010289", item: { count: 1, id: "firstworks:copper_loom" }, type: "item" }
-			]
-			x: 18.0d
-			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -168,37 +145,36 @@
 				"7100000000000219"
 			]
 			id: "7100000000000266"
-			title: "Rotary Grinding and Plaster"
-			description: ["Copper fasteners improve the quern while kiln-burned lime opens a plaster construction loop. These are parallel industries, not dead-end collectibles."]
+			title: "Bulk Milling and Plaster"
+			description: ["Build the Quern from Copper Fasteners, stone and wooden slabs. Crank it manually to grind grain or minerals in batches. Heat calcite to make lime, then combine lime, sand and water in a clay bucket to make plaster."]
 			tasks: [
-				{ id: "7100000000010401", item: { count: 1, id: "firstworks:rotary_quern" }, type: "item" }
+				{ id: "7100000000010401", item: { count: 1, id: "firstworks:quern" }, type: "item" }
 				{ count: 4L, id: "7100000000010290", item: { count: 1, id: "firstworks:plaster" }, type: "item" }
 			]
 			x: 18.0d
-			y: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
 				"7100000000000105"
-				"7100000000000276"
-				"7100000000000277"
+				"7100000000000219"
 				"7100000000000266"
 			]
 			id: "7100000000000117"
 			shape: "hexagon"
 			size: 1.5d
 			title: "Copper Age Complete"
-			description: ["This is the Tin boundary. You have proved casting, annealing, hammer-working, airflow, heavy leather, wire, fasteners, utilities, textile upgrades, rotary grinding, and plaster. Tin can now matter because the Bronze foundry is finally reachable."]
+			description: ["Complete primitive casting, annealing and forging, the bellows and refractory workshop, copper knife and fasteners, Quern milling and plaster. These establish the Tin boundary before the Bronze foundry."]
 			tasks: [
 				{ count: 4L, id: "7100000000010120", item: { count: 1, id: "firstworks:cast_copper_billet" }, type: "item" }
-				{ count: 4L, id: "7100000000010121", item: { count: 1, id: "firstworks:copper_wire" }, type: "item" }
+				{ count: 4L, id: "7100000000010121", item: { count: 1, id: "minecraft:copper_ingot" }, type: "item" }
 				{ id: "7100000000010291", item: { count: 1, id: "firstworks:bellows" }, type: "item" }
 				{ count: 4L, id: "7100000000010292", item: { count: 1, id: "firstworks:copper_fasteners" }, type: "item" }
-				{ id: "7100000000010293", item: { count: 1, id: "firstworks:copper_shears" }, type: "item" }
+				{ id: "7100000000010293", item: { count: 1, id: "firstworks:copper_knife" }, type: "item" }
 				{ id: "7100000000010294", item: { count: 1, id: "firstworks:kiln" }, type: "item" }
 				{ id: "7100000000010295", item: { count: 1, id: "firstworks:heavy_leather" }, type: "item" }
 				{ id: "7100000000010296", item: { count: 1, id: "firstworks:plaster" }, type: "item" }
-				{ id: "7100000000010297", item: { count: 1, id: "firstworks:rotary_quern" }, type: "item" }
+				{ id: "7100000000010297", item: { count: 1, id: "firstworks:quern" }, type: "item" }
 			]
 			x: 21.0d
 			y: 3.0d
