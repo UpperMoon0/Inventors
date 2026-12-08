@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:bladed_tall_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_sandy_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_red_sandy_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tall_dead_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:steppe_tall_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:windswept_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cattail",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:barley",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:tassel",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:elephant_ear",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_shrub",
+      "required": false
+    },
+    {
+      "id": "#regions_unexplored:shrubs",
+      "required": false
+    },
+    {
+      "id": "minecraft:tall_dry_grass",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_rice",
+      "required": false
+    }
+  ]
+}
