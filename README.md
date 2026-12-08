@@ -2,7 +2,7 @@
 
 **Inventors** is a progression-focused Minecraft 1.21.1 NeoForge modpack about engineering your way from primitive manual processing to mechanical and automated industry.
 
-`Minecraft 1.21.1 · NeoForge 21.1.247 · Java 21 · Beta`
+`Minecraft 1.21.1 · NeoForge 21.1.249 · Java 21 · Beta`
 
 > **Beta status:** the pack is actively developed and quest content is still being balanced. Updates may change recipes and progression. Back up your worlds before updating.
 
