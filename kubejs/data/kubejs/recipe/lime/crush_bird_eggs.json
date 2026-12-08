@@ -1,0 +1,22 @@
+{
+  "type": "firstworks:mortar_grinding",
+  "ingredient": {
+    "tag": "kubejs:lime_sources/eggs"
+  },
+  "input_count": 4,
+  "result": {
+    "id": "kubejs:crushed_eggshells",
+    "count": 1
+  },
+  "duration": 40,
+  "processing": [
+    {
+      "action": "crush",
+      "count": 3
+    },
+    {
+      "action": "grind",
+      "duration": 40
+    }
+  ]
+}

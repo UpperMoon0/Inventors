@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "kubejs:lime_sources/dead_coral_pieces"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfmg:limesand",
+      "chance": 0.25
+    }
+  ],
+  "processing_time": 150
+}
