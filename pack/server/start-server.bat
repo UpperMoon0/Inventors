@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "NEOFORGE_VERSION=21.1.249"
+set "NEOFORGE_VERSION=21.1.268"
 set "INSTALLER=neoforge-%NEOFORGE_VERSION%-installer.jar"
 
 if not exist "libraries\net\neoforged\neoforge\%NEOFORGE_VERSION%\win_args.txt" (

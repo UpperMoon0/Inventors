@@ -4,7 +4,7 @@
   "author": "UpperMoon0",
   "curseForgeProjectId": 1480135,
   "minecraftVersion": "1.21.1",
-  "neoForgeVersion": "21.1.249",
+  "neoForgeVersion": "21.1.268",
   "javaVersion": 21,
   "releaseType": "beta",
   "embeddedProjectIds": [],
@@ -16,7 +16,8 @@
     455508,
     238222,
     60089,
-    394468
+    394468,
+    1700987
   ],
   "serverExcludedPaths": [
     "kubejs/assets/*",
