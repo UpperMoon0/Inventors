@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:calcite",
+    "create:layered_calcite",
+    "create:limestone",
+    "create:layered_limestone",
+    "regions_unexplored:chalk"
+  ]
+}

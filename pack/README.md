@@ -1,6 +1,6 @@
 # Inventors packaging
 
-`pack.json` is the release source of truth. The CurseForge dependency list is generated from the tracked `minecraftinstance.json`; in-house jars are embedded from tracked files under `mods/`.
+`pack.json` is the release source of truth. The CurseForge dependency list is generated from the tracked `minecraftinstance.json`; CurseForge-managed JARs (including in-house releases) are resolved by their pinned file IDs. Only explicitly embedded, non-manifest JARs should be tracked under `mods/`.
 
 Build both distributions from the repository root:
 

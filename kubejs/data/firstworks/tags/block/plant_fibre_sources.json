@@ -1,0 +1,133 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "regions_unexplored:frozen_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:bladed_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:short_sandy_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:short_red_sandy_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:short_dead_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:grass_sprouts",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:steppe_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_fern",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mycotoxic_grass",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:clover",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:steppe_shrub",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:glistering_sprout",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:brimsprout",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cobalt_roots",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:duckweed",
+      "required": false
+    },
+    {
+      "id": "minecraft:short_dry_grass",
+      "required": false
+    },
+    {
+      "id": "minecraft:bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:firefly_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_shrub",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sandy_shrub",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_beetroots",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_cabbages",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_carrots",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_onions",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_potatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:wild_tomatoes",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_moss_scraggly",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_moss_short",
+      "required": false
+    },
+    {
+      "id": "rocketnautics:lunar_moss_stiff",
+      "required": false
+    },
+    {
+      "id": "mynethersdelight:powdery_cane",
+      "required": false
+    },
+    {
+      "id": "ends_delight:chorus_succulent",
+      "required": false
+    }
+  ]
+}

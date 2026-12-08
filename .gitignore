@@ -59,9 +59,8 @@ desktop.ini
 .mixin.out/
 command_history.txt
 
-# Mod JARs (third-party launcher-managed mods ignored, custom in-house mods tracked)
+# Mod JARs (CurseForge-managed; exact file IDs are tracked in minecraftinstance.json)
 mods/*
-!mods/immersive_portals*.jar
 
 # Reproducible modpack build output
 dist/

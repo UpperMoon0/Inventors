@@ -29,6 +29,11 @@ ServerEvents.recipes(event => {
         event.remove({ type: 'minecraft:blasting', output: ingot })
     })
 
+    // Raw barley must not bypass the Firstworks milling and dough progression.
+    ;['minecraft:smelting', 'minecraft:smoking', 'minecraft:campfire_cooking', 'minecraft:blasting'].forEach(type => {
+        event.remove({ type: type, input: 'regions_unexplored:barley', output: 'minecraft:bread' })
+    })
+
     // Firstworks owns early charcoal production via the Charcoal Mound.
     // Smelting logs into charcoal in furnaces is disabled.
     event.remove({ type: 'minecraft:smelting', output: 'minecraft:charcoal' })
